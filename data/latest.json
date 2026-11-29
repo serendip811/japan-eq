@@ -1,7 +1,23 @@
 {
-  "fetchedAt": "2026-11-28T23:19:00.976Z",
-  "count": 5983,
+  "fetchedAt": "2026-11-29T05:23:41.362Z",
+  "count": 5984,
   "earthquakes": [
+    {
+      "eventID": "20261129131721",
+      "dateTime": "2026-11-29 04:17:00",
+      "epicenter": "Adjacent Sea of Okinawa Main Island",
+      "epicenterKr": "오키나와 본섬 근해",
+      "magnitude": "4.7",
+      "depth": 50,
+      "lat": 26.3,
+      "lon": 127.4,
+      "maxIntensity": "3",
+      "reportedDateTime": "2026-11-29T13:21:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+26.3+127.4-50000/",
+      "areaCode": "850",
+      "jsonFile": "20261129132139_20261129131721_VXSE5k_1.json"
+    },
     {
       "eventID": "20261129081449",
       "dateTime": "2026-11-28 23:14:00",
