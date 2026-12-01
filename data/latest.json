@@ -1,7 +1,39 @@
 {
-  "fetchedAt": "2026-11-30T14:52:45.328Z",
-  "count": 5993,
+  "fetchedAt": "2026-12-01T05:28:35.650Z",
+  "count": 5995,
   "earthquakes": [
+    {
+      "eventID": "20261201085255",
+      "dateTime": "2026-11-30 23:52:00",
+      "epicenter": "Adjacent Sea of Goto Islands",
+      "epicenterKr": "고토 열도 근해",
+      "magnitude": "2.1",
+      "depth": 10,
+      "lat": 32.7,
+      "lon": 129.8,
+      "maxIntensity": "1",
+      "reportedDateTime": "2026-12-01T08:57:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+32.7+129.8-10000/",
+      "areaCode": "783",
+      "jsonFile": "20261201085710_20261201085255_VXSE5k_1.json"
+    },
+    {
+      "eventID": "20261201055948",
+      "dateTime": "2026-11-30 20:59:00",
+      "epicenter": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "epicenterKr": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "3.4",
+      "depth": 10,
+      "lat": 32.3,
+      "lon": 130.5,
+      "maxIntensity": "3",
+      "reportedDateTime": "2026-12-01T06:05:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+32.3+130.5-10000/",
+      "areaCode": "743",
+      "jsonFile": "20261201060504_20261201055948_VXSE5k_1.json"
+    },
     {
       "eventID": "20261130191054",
       "dateTime": "2026-11-30 10:10:00",
