@@ -1,8 +1,40 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-04T12:46:41.296Z",
-  "count": 13,
+  "fetchedAt": "2026-12-04T21:21:03.866Z",
+  "count": 15,
   "earthquakes": [
+    {
+      "eventID": "20261205012544",
+      "dateTime": "2026-12-04 16:25:00",
+      "epicenter": "Northern Ibaraki Prefecture",
+      "epicenterKr": "이바라키 현 북부",
+      "magnitude": "3.7",
+      "depth": 60,
+      "lat": 36.5,
+      "lon": 140.6,
+      "maxIntensity": "2",
+      "reportedDateTime": "2026-12-05T01:28:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+36.5+140.6-60000/",
+      "areaCode": "300",
+      "jsonFile": "20261205012850_20261205012544_VXSE5k_1.json"
+    },
+    {
+      "eventID": "20261204222840",
+      "dateTime": "2026-12-04 13:28:00",
+      "epicenter": "Kumamoto Region, Kumamoto Prefecture",
+      "epicenterKr": "Kumamoto Region, Kumamoto Prefecture",
+      "magnitude": "2.8",
+      "depth": 10,
+      "lat": 32.5,
+      "lon": 130.6,
+      "maxIntensity": "1",
+      "reportedDateTime": "2026-12-04T22:31:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+32.5+130.6-10000/",
+      "areaCode": "741",
+      "jsonFile": "20261204223136_20261204222840_VXSE5k_1.json"
+    },
     {
       "eventID": "20261204183242",
       "dateTime": "2026-12-04 09:32:00",
