@@ -1,7 +1,39 @@
 {
-  "fetchedAt": "2026-12-05T12:54:36.031Z",
-  "count": 6008,
+  "fetchedAt": "2026-12-05T21:06:39.048Z",
+  "count": 6010,
   "earthquakes": [
+    {
+      "eventID": "20261206052849",
+      "dateTime": "2026-12-05 20:28:00",
+      "epicenter": "Off the northeast Coast of Amami-Oshima Island",
+      "epicenterKr": "아마미 오시마 동북 해역",
+      "magnitude": "4.1",
+      "depth": 70,
+      "lat": 29.4,
+      "lon": 129.9,
+      "maxIntensity": "2",
+      "reportedDateTime": "2026-12-06T05:31:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+29.4+129.9-70000/",
+      "areaCode": "823",
+      "jsonFile": "20261206053153_20261206052849_VXSE5k_1.json"
+    },
+    {
+      "eventID": "20261205221159",
+      "dateTime": "2026-12-05 13:11:00",
+      "epicenter": "Off the east Coast of Aomori Prefecture",
+      "epicenterKr": "아오모리 현 동쪽 앞바다",
+      "magnitude": "3.4",
+      "depth": 60,
+      "lat": 40.9,
+      "lon": 142.1,
+      "maxIntensity": "1",
+      "reportedDateTime": "2026-12-05T22:14:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+40.9+142.1-60000/",
+      "areaCode": "285",
+      "jsonFile": "20261205221443_20261205221159_VXSE5k_1.json"
+    },
     {
       "eventID": "20261205012544",
       "dateTime": "2026-12-04 16:25:00",
