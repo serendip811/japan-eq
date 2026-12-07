@@ -1,7 +1,39 @@
 {
-  "fetchedAt": "2026-12-07T01:42:59.700Z",
-  "count": 6020,
+  "fetchedAt": "2026-12-07T10:56:50.241Z",
+  "count": 6022,
   "earthquakes": [
+    {
+      "eventID": "20261207170000",
+      "dateTime": "2026-12-07 08:00:00",
+      "epicenter": "",
+      "epicenterKr": "",
+      "magnitude": "",
+      "depth": null,
+      "lat": null,
+      "lon": null,
+      "maxIntensity": "",
+      "reportedDateTime": "2026-12-07T17:00:00+09:00",
+      "title": "南海トラフ地震関連解説情報",
+      "coordinates": "",
+      "areaCode": "",
+      "jsonFile": "20261207170008_20261207170000_VYSE52_0.json"
+    },
+    {
+      "eventID": "20261207145721",
+      "dateTime": "2026-12-07 05:57:00",
+      "epicenter": "Central Nemuro Region, Hokkaido",
+      "epicenterKr": "네무로 지방 중부",
+      "magnitude": "4.1",
+      "depth": 90,
+      "lat": 43.4,
+      "lon": 145.2,
+      "maxIntensity": "2",
+      "reportedDateTime": "2026-12-07T15:00:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+43.4+145.2-90000/",
+      "areaCode": "166",
+      "jsonFile": "20261207150030_20261207145721_VXSE5k_1.json"
+    },
     {
       "eventID": "20261207043432",
       "dateTime": "2026-12-06 19:34:00",
