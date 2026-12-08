@@ -1,8 +1,40 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-07T10:56:50.213Z",
-  "count": 29,
+  "fetchedAt": "2026-12-08T00:18:28.554Z",
+  "count": 31,
   "earthquakes": [
+    {
+      "eventID": "20261207230925",
+      "dateTime": "2026-12-07 14:09:00",
+      "epicenter": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "epicenterKr": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "3.5",
+      "depth": 10,
+      "lat": 32.3,
+      "lon": 130.4,
+      "maxIntensity": "2",
+      "reportedDateTime": "2026-12-07T23:12:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+32.3+130.4-10000/",
+      "areaCode": "743",
+      "jsonFile": "20261207231211_20261207230925_VXSE5k_1.json"
+    },
+    {
+      "eventID": "20261207203611",
+      "dateTime": "2026-12-07 11:36:00",
+      "epicenter": "Off the Coast of Fukushima Prefecture",
+      "epicenterKr": "후쿠시마 현 바다",
+      "magnitude": "4.0",
+      "depth": 60,
+      "lat": 37.8,
+      "lon": 141.7,
+      "maxIntensity": "2",
+      "reportedDateTime": "2026-12-07T20:38:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+37.8+141.7-60000/",
+      "areaCode": "289",
+      "jsonFile": "20261207203855_20261207203611_VXSE5k_1.json"
+    },
     {
       "eventID": "20261207170000",
       "dateTime": "2026-12-07 08:00:00",
