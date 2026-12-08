@@ -1,8 +1,40 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-08T00:18:28.554Z",
-  "count": 31,
+  "fetchedAt": "2026-12-08T11:36:17.066Z",
+  "count": 33,
   "earthquakes": [
+    {
+      "eventID": "20261208170103",
+      "dateTime": "2026-12-08 08:01:00",
+      "epicenter": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "epicenterKr": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "2.5",
+      "depth": 10,
+      "lat": 32.4,
+      "lon": 130.5,
+      "maxIntensity": "1",
+      "reportedDateTime": "2026-12-08T17:03:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+32.4+130.5-10000/",
+      "areaCode": "743",
+      "jsonFile": "20261208170346_20261208170103_VXSE5k_1.json"
+    },
+    {
+      "eventID": "20261208124408",
+      "dateTime": "2026-12-08 03:44:00",
+      "epicenter": "Northern Nagano Prefecture",
+      "epicenterKr": "Northern Nagano Prefecture",
+      "magnitude": "2.1",
+      "depth": 0,
+      "lat": 36.5,
+      "lon": 137.9,
+      "maxIntensity": "1",
+      "reportedDateTime": "2026-12-08T12:47:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+36.5+137.9+0/",
+      "areaCode": "420",
+      "jsonFile": "20261208124704_20261208124408_VXSE5k_1.json"
+    },
     {
       "eventID": "20261207230925",
       "dateTime": "2026-12-07 14:09:00",
