@@ -1,7 +1,39 @@
 {
-  "fetchedAt": "2026-12-08T11:36:17.191Z",
-  "count": 6026,
+  "fetchedAt": "2026-12-08T23:01:12.517Z",
+  "count": 6028,
   "earthquakes": [
+    {
+      "eventID": "20261209054200",
+      "dateTime": "2026-12-08 20:42:00",
+      "epicenter": "Off the Coast of Iwate Prefecture",
+      "epicenterKr": "이와테 현 바다",
+      "magnitude": "4.0",
+      "depth": 40,
+      "lat": 40.1,
+      "lon": 142.4,
+      "maxIntensity": "1",
+      "reportedDateTime": "2026-12-09T05:44:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+40.1+142.4-40000/",
+      "areaCode": "286",
+      "jsonFile": "20261209054451_20261209054200_VXSE5k_1.json"
+    },
+    {
+      "eventID": "20261209043023",
+      "dateTime": "2026-12-08 19:30:00",
+      "epicenter": "Kumamoto Region, Kumamoto Prefecture",
+      "epicenterKr": "Kumamoto Region, Kumamoto Prefecture",
+      "magnitude": "2.3",
+      "depth": 0,
+      "lat": 32.5,
+      "lon": 130.6,
+      "maxIntensity": "1",
+      "reportedDateTime": "2026-12-09T04:32:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+32.5+130.6+0/",
+      "areaCode": "741",
+      "jsonFile": "20261209043254_20261209043023_VXSE5k_1.json"
+    },
     {
       "eventID": "20261208170103",
       "dateTime": "2026-12-08 08:01:00",
