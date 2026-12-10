@@ -1,8 +1,40 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-09T23:02:56.385Z",
-  "count": 39,
+  "fetchedAt": "2026-12-10T12:54:31.142Z",
+  "count": 41,
   "earthquakes": [
+    {
+      "eventID": "20261210171738",
+      "dateTime": "2026-12-10 08:17:00",
+      "epicenter": "Adjacent Sea of Tanegashima Island",
+      "epicenterKr": "다네가 섬 근해",
+      "magnitude": "3.1",
+      "depth": 10,
+      "lat": 30.4,
+      "lon": 131,
+      "maxIntensity": "1",
+      "reportedDateTime": "2026-12-10T17:20:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+30.4+131.0-10000/",
+      "areaCode": "790",
+      "jsonFile": "20261210172028_20261210171738_VXSE5k_1.json"
+    },
+    {
+      "eventID": "20261210100022",
+      "dateTime": "2026-12-10 01:00:00",
+      "epicenter": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "epicenterKr": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "2.8",
+      "depth": 10,
+      "lat": 32.3,
+      "lon": 130.4,
+      "maxIntensity": "1",
+      "reportedDateTime": "2026-12-10T10:02:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+32.3+130.4-10000/",
+      "areaCode": "743",
+      "jsonFile": "20261210100258_20261210100022_VXSE5k_1.json"
+    },
     {
       "eventID": "20261210001256",
       "dateTime": "2026-12-09 15:12:00",
