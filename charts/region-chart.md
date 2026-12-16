@@ -5,7 +5,7 @@ xychart-beta
     title "지역별 지진 발생 횟수"
     x-axis ["Adjacent", "Off", "Kumamoto", "Amakusa", "Northern", "Southern", "Eastern", "Central", "Aso", "Noto,"]
     y-axis "발생 횟수" 0 --> 2684
-    bar [2682, 951, 532, 453, 279, 213, 156, 96, 70, 68]
+    bar [2682, 951, 532, 455, 279, 213, 156, 96, 70, 68]
 ```
 
-업데이트 시간: 2026-12-16 15:47:17
+업데이트 시간: 2026-12-16 22:53:34
