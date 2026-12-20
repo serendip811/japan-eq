@@ -1,7 +1,23 @@
 {
-  "fetchedAt": "2026-12-20T16:46:10.813Z",
-  "count": 6102,
+  "fetchedAt": "2026-12-20T20:25:45.348Z",
+  "count": 6103,
   "earthquakes": [
+    {
+      "eventID": "20261221025119",
+      "dateTime": "2026-12-20 17:51:00",
+      "epicenter": "Northern Miyagi Prefecture",
+      "epicenterKr": "미야기 현 북부",
+      "magnitude": "2.9",
+      "depth": 20,
+      "lat": 38.6,
+      "lon": 141.1,
+      "maxIntensity": "1",
+      "reportedDateTime": "2026-12-21T02:54:00+09:00",
+      "title": "Earthquake and Seismic Intensity Information",
+      "coordinates": "+38.6+141.1-20000/",
+      "areaCode": "220",
+      "jsonFile": "20261221025406_20261221025119_VXSE5k_1.json"
+    },
     {
       "eventID": "20261220161914",
       "dateTime": "2026-12-20 07:19:00",
